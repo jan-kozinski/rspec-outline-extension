@@ -1,0 +1,44 @@
+{
+  "name": "rspec-outline",
+  "displayName": "RSpec Outline",
+  "description": "Provides document symbols for RSpec test files to enable sticky scroll and outline view",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jan-kozinski/rspec-outline"
+  },
+  "version": "1.0.0",
+  "publisher": "Jan Koziński",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "activationEvents": [
+    "onLanguage:ruby"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "languages": [
+      {
+        "id": "ruby",
+        "extensions": [
+          ".rb"
+        ]
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "@types/vscode": "^1.74.0",
+    "typescript": "^5.0.0"
+  }
+}
+
